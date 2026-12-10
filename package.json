@@ -30,7 +30,7 @@
     "qrcode": "^1.5.4",
     "simple-git": "^4.0.2",
     "uiohook-napi": "^1.5.5",
-    "ws": "^8.18.3"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@monaco-editor/react": "^4.7.0",
